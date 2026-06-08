@@ -1,0 +1,94 @@
+{
+  "model": {
+    "file": "food_recommender.onnx",
+    "input_name": "target_nutrition",
+    "output_name": "similarities",
+    "feature_order": [
+      "calories",
+      "carbs_g",
+      "calcium_mg",
+      "fat_g",
+      "protein_g",
+      "saturated_fat_g",
+      "vitamin_c_mg",
+      "fiber_g",
+      "iron_mg",
+      "sodium_mg",
+      "sugar_g",
+      "cholesterol_mg"
+    ],
+    "n_foods": 30900,
+    "n_features": 12
+  },
+  "data_file": "foods.json",
+  "allergens": [
+    "gluten",
+    "dairy",
+    "nuts",
+    "soy",
+    "eggs",
+    "fish"
+  ],
+  "diet_options": [
+    "none",
+    "vegetarian",
+    "vegan"
+  ],
+  "goals": [
+    "lose_weight",
+    "maintain",
+    "gain_muscle"
+  ],
+  "activity_levels": {
+    "sedentary": 1.2,
+    "light": 1.375,
+    "moderate": 1.55,
+    "active": 1.725,
+    "very_active": 1.9
+  },
+  "goal_calorie_adjustment": {
+    "lose_weight": -500,
+    "maintain": 0,
+    "gain_muscle": 300
+  },
+  "macro_ratios": {
+    "lose_weight": {
+      "protein": 0.3,
+      "carbs": 0.4,
+      "fat": 0.3
+    },
+    "gain_muscle": {
+      "protein": 0.3,
+      "carbs": 0.5,
+      "fat": 0.2
+    },
+    "maintain": {
+      "protein": 0.2,
+      "carbs": 0.5,
+      "fat": 0.3
+    }
+  },
+  "bmi_categories": {
+    "underweight": [
+      0,
+      18.5
+    ],
+    "normal": [
+      18.5,
+      25
+    ],
+    "overweight": [
+      25,
+      30
+    ],
+    "obese": [
+      30,
+      100
+    ]
+  },
+  "scoring_weights": {
+    "similarity": 0.6,
+    "health_score": 0.3,
+    "healthy_subset_bonus": 0.1
+  }
+}

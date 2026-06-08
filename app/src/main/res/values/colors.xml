@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="accent">#FFC107</color>
+    <color name="background">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Health score grades -->
+    <color name="health_good">#43A047</color>
+    <color name="health_medium">#FB8C00</color>
+    <color name="health_bad">#E53935</color>
+
+    <!-- Default Android colors yang dipakai theme -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
